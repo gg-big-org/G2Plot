@@ -1,0 +1,11 @@
+{
+  "name": "@antv/g2plot",
+  "version": "3.0.0-alpha.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "https://github.com/orgs/antvis/people",
+  "license": "ISC"
+}
