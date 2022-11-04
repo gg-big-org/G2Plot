@@ -69,7 +69,6 @@ temp
 .DS_Store
 .idea
 .cache
-demos/assets/screenshots
 /lib
 /esm
 /dist
@@ -78,5 +77,3 @@ demos/assets/screenshots
 *.un~
 
 .vscode
-/stats.json
-.umi
