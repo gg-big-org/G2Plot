@@ -47,6 +47,13 @@ export default defineConfig({
         },
         order: 0,
       },
+      {
+        slug: 'theme-set',
+        title: {
+          zh: 'ThemeSet',
+          en: 'ThemeSet',
+        },
+      },
     ],
     ecosystems: [
       {
@@ -425,6 +432,7 @@ export default defineConfig({
   alias: {
     // 根据自己项目结构书写绝对路径
     '@': __dirname,
+    '@antv/g2plot': require.resolve('./src/index.ts'),
   },
   links: [
   ],

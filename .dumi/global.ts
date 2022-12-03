@@ -1,3 +1,7 @@
+require('./style.css');
+require('./github-markdown-light.css');
+require('./prism-one-light.css');
+
 /**
  * 增加自己的全局变量，用于 DEMO 中的依赖
  */
